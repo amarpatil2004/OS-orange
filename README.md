@@ -10,7 +10,7 @@
 
 ```bash
 sudo apt update && sudo apt install -y gcc build-essential libssl-dev
-export PES_AUTHOR=amar <PES1UG24AM031>"
+export PES_AUTHOR=amar<PES1UG24AM031>"
 make all
 ```
 
